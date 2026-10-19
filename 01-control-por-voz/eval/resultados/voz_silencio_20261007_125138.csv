@@ -1,0 +1,31 @@
+condicion,frase,esperada,repeticion,whisper_crudo,texto_corregido,wer,transcripcion_exacta,predicha,correcta,latencia_whisper_s,latencia_llm_s,latencia_total_s,salida_llm
+silencio,abre la mano,MANO_ABIERTA,1,Abre la mano.,abre la mano,0.000,1,MANO_ABIERTA,1,0.387,2.123,2.910,MANO_ABIERTA
+silencio,abre la mano,MANO_ABIERTA,2,Abre la mano.,abre la mano,0.000,1,MANO_ABIERTA,1,0.323,1.902,2.225,MANO_ABIERTA
+silencio,extiende todos los dedos,MANO_ABIERTA,1,Extiende todos los dedos.,extiende todos los dedos,0.000,1,MANO_ABIERTA,1,0.327,1.687,2.014,MANO_ABIERTA
+silencio,extiende todos los dedos,MANO_ABIERTA,2,Extiende todos los dedos.,extiende todos los dedos,0.000,1,MANO_ABIERTA,1,0.331,1.767,2.098,MANO_ABIERTA
+silencio,estira la mano,MANO_ABIERTA,1,Estira la mano.,estira la mano,0.000,1,MANO_ABIERTA,1,0.334,0.928,1.262,MANO_ABIERTA
+silencio,estira la mano,MANO_ABIERTA,2,Estira la mano.,estira la mano,0.000,1,MANO_ABIERTA,1,0.317,1.153,1.470,MANO_ABIERTA
+silencio,haz un puño,PUNO,1,Haz un puño.,haz un puño,0.000,1,PUNO,1,0.321,3.371,3.692,PUNO
+silencio,haz un puño,PUNO,2,Haz un puño.,haz un puño,0.000,1,PUNO,1,0.328,1.878,2.205,PUNO
+silencio,cierra la mano,PUNO,1,Cierra la mano.,cierra la mano,0.000,1,PUNO,1,0.329,2.600,2.928,PUNO
+silencio,cierra la mano,PUNO,2,Cierra la mano.,cierra la mano,0.000,1,PUNO,1,0.319,1.625,1.944,PUNO
+silencio,aprieta los dedos,PUNO,1,Aprieta los dedos.,aprieta los dedos,0.000,1,PUNO,1,0.318,1.072,1.389,PUNO
+silencio,aprieta los dedos,PUNO,2,Aprieta los dedos.,aprieta los dedos,0.000,1,PUNO,1,0.321,1.627,1.948,PUNO
+silencio,señala,SENALAR,1,Señala.,señala,0.000,1,SENALAR,1,0.302,1.526,1.828,SENALAR
+silencio,señala,SENALAR,2,Señala.,señala,0.000,1,SENALAR,1,0.310,1.256,1.566,SENALAR
+silencio,apunta con el índice,SENALAR,1,Apunta con el índice.,apunta con el índice,0.000,1,SENALAR,1,0.321,1.653,1.974,SENALAR
+silencio,apunta con el índice,SENALAR,2,Apunta con el indice.,apunta con el indice,0.000,1,SENALAR,1,0.317,1.076,1.392,SENALAR
+silencio,cierra todos los dedos menos el índice,SENALAR,1,"Cierra todos los dedos, menos el índice.",cierra todos los dedos menos el índice,0.000,1,SENALAR,1,0.336,1.333,1.670,SENALAR
+silencio,cierra todos los dedos menos el índice,SENALAR,2,"Cierra todos los dedos, menos el índice.",cierra todos los dedos menos el índice,0.000,1,SENALAR,1,0.333,1.209,1.542,SENALAR
+silencio,regresa a la posición inicial,HOME,1,Regresa a la posición inicial.,regresa a la posición inicial,0.000,1,HOME,1,0.317,1.774,2.091,HOME
+silencio,regresa a la posición inicial,HOME,2,Regresa a la posición inicial,regresa a la posición inicial,0.000,1,HOME,1,0.321,1.532,1.854,HOME
+silencio,vuelve al inicio,HOME,1,Vuelve al inicio.,vuelve al inicio,0.000,1,HOME,1,0.317,1.228,1.544,HOME
+silencio,vuelve al inicio,HOME,2,Vuelve al inicio.,vuelve al inicio,0.000,1,HOME,1,0.321,1.095,1.416,HOME
+silencio,levanta el pulgar,NO_VALIDO,1,Levanta el pulgar.,levanta el pulgar,0.000,1,NO_VALIDO,1,0.309,1.969,2.278,NO_VALIDO
+silencio,levanta el pulgar,NO_VALIDO,2,Levanta el pulver.,levanta el pulver,0.333,0,NO_VALIDO,1,0.313,2.096,2.409,NO_VALIDO
+silencio,toma la botella,NO_VALIDO,1,Toma la botella.,toma la botella,0.000,1,NO_VALIDO,1,0.315,1.404,1.719,NO_VALIDO
+silencio,toma la botella,NO_VALIDO,2,Toma la botella.,toma la botella,0.000,1,NO_VALIDO,1,0.302,1.438,1.740,NO_VALIDO
+silencio,¿qué hora es?,NO_VALIDO,1,¿Qué hora es?,¿qué hora es,0.000,1,NO_VALIDO,1,0.319,1.002,1.322,NO_VALIDO
+silencio,¿qué hora es?,NO_VALIDO,2,¿Qué hora es?,¿qué hora es,0.000,1,NO_VALIDO,1,0.307,0.963,1.269,NO_VALIDO
+silencio,saluda con la mano,NO_VALIDO,1,Saluda con la mano.,saluda con la mano,0.000,1,MANO_ABIERTA,0,0.325,1.379,1.704,MANO_ABIERTA
+silencio,saluda con la mano,NO_VALIDO,2,Saluda con la mano.,saluda con la mano,0.000,1,MANO_ABIERTA,0,0.321,1.105,1.427,MANO_ABIERTA
