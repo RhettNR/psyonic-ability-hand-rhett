@@ -1,0 +1,15 @@
+# Entornos y caché de Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Claves
+.env
+
+# Copias locales de la librería: rompen el import de la oficial
+ah_wrapper.py
+
+# Sistema
+.DS_Store
+Thumbs.db
