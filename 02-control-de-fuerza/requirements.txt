@@ -1,3 +1,0 @@
-ability_hand==0.2.2
-numpy
-opencv-python
