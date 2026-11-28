@@ -12,7 +12,7 @@ dependencias y resultados.
 | Carpeta | Proyecto | Estado | Resultado principal |
 | --- | --- | --- | --- |
 | [`01-control-por-voz`](01-control-por-voz/) | Control de la mano por voz en español con Whisper y un LLM | Terminado | 93.3 % de gestos correctos por voz, en silencio y con ruido; latencia mediana de 1.78 s |
-| [`02-control-de-fuerza`](02-control-de-fuerza/) | Apretar un objeto blando hasta una fuerza objetivo (corriente de los motores) mientras una cámara mide cuánto se aplasta | En desarrollo | Fuerza controlada de 1.8 a 3.0 N con el pulgar (calibrada con báscula); el avance crece con la fuerza |
+| [`02-control-de-fuerza`](02-control-de-fuerza/) | Apretar un objeto blando hasta una fuerza objetivo (corriente de los motores) mientras una cámara mide cuánto se aplasta | Terminado | Fuerza controlada de 1.8 a 3.0 N con el pulgar (calibrada con báscula); el avance crece con la fuerza |
 
 ## La mano
 
